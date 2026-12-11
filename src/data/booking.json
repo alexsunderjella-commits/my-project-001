@@ -1,0 +1,77 @@
+{
+  "bookings": [
+    {
+      "id": "BK-2026-8901",
+      "userId": "USR-001",
+      "productId": "PRD-TOUR-001",
+      "productTitle": "Du Thuyền Hạ Long 5 Sao 2N1Đ — Hang Sửng Sốt & Đảo Titop",
+      "travelDate": "2026-12-26",
+      "guests": { "adults": 2, "children": 0, "rooms": 1 },
+      "totalAmount": 7500000,
+      "discountAmount": 200000,
+      "couponCode": "WANDER200",
+      "paymentMethod": "VNPay QR",
+      "paymentStatus": "paid",
+      "bookingStatus": "confirmed",
+      "eTicketCode": "VW-HL-994821",
+      "checkedIn": false,
+      "createdAt": "2026-12-10T09:15:00"
+    },
+    {
+      "id": "BK-2026-8902",
+      "userId": "USR-001",
+      "productId": "PRD-ACT-007",
+      "productTitle": "Vé Sun World Bà Nà Hills & Cầu Vàng + Buffet Trưa Quốc Tế",
+      "travelDate": "2027-01-05",
+      "guests": { "adults": 3, "children": 1, "rooms": 0 },
+      "totalAmount": 4200000,
+      "discountAmount": 400000,
+      "couponCode": "TET2027",
+      "paymentMethod": "MoMo",
+      "paymentStatus": "paid",
+      "bookingStatus": "confirmed",
+      "eTicketCode": "VW-BN-551029",
+      "checkedIn": true,
+      "createdAt": "2026-12-08T14:30:00"
+    },
+    {
+      "id": "BK-2026-8903",
+      "userId": "USR-004",
+      "productId": "PRD-HOMESTAY-003",
+      "productTitle": "Lá Phong Pine Hill Villa Đà Lạt — View Rừng Thông & Săn Mây",
+      "travelDate": "2026-12-29",
+      "guests": { "adults": 4, "children": 0, "rooms": 1 },
+      "totalAmount": 3300000,
+      "discountAmount": 0,
+      "couponCode": "",
+      "paymentMethod": "Thẻ Visa/Mastercard",
+      "paymentStatus": "pending_refund",
+      "bookingStatus": "refund_requested",
+      "eTicketCode": "VW-DL-330192",
+      "checkedIn": false,
+      "createdAt": "2026-12-05T19:45:00"
+    }
+  ],
+  "coupons": [
+    { "code": "WANDER200", "title": "Giảm 200.000đ cho đơn từ 3 triệu", "type": "fixed", "value": 200000, "minOrder": 3000000, "expiry": "2027-03-31", "active": true },
+    { "code": "TET2027", "title": "Giảm 10% tối đa 500.000đ mùa lễ hội", "type": "percent", "value": 10, "maxDiscount": 500000, "minOrder": 1500000, "expiry": "2027-02-28", "active": true },
+    { "code": "VIPFLIGHT", "title": "Giảm 150.000đ đặt vé máy bay & tàu", "type": "fixed", "value": 150000, "minOrder": 1000000, "expiry": "2027-06-30", "active": true }
+  ],
+  "invoices": [
+    { "id": "INV-1001", "bookingId": "BK-2026-8901", "customer": "Nguyễn Minh Anh", "amount": 7500000, "tax": 681818, "date": "2026-12-10", "status": "Đã xuất HĐĐT" },
+    { "id": "INV-1002", "bookingId": "BK-2026-8902", "customer": "Nguyễn Minh Anh", "amount": 4200000, "tax": 381818, "date": "2026-12-08", "status": "Đã xuất HĐĐT" }
+  ],
+  "refundRequests": [
+    { "id": "RFD-01", "bookingId": "BK-2026-8903", "customer": "Lê Hương Giang", "reason": "Thay đổi lịch công tác đột xuất", "amount": 2640000, "status": "Chờ duyệt", "requestedAt": "2026-12-11" },
+    { "id": "RFD-02", "bookingId": "BK-2026-8840", "customer": "Phạm Văn Hải", "reason": "Thời tiết xấu hoãn chuyến tàu", "amount": 1950000, "status": "Đã hoàn tiền", "requestedAt": "2026-12-04" }
+  ],
+  "insurances": [
+    { "id": "INS-BASIC", "name": "Bảo hiểm Du lịch Cơ bản (Chubb)", "price": 85000, "coverage": "500.000.000đ (Y tế & Trễ chuyến)" },
+    { "id": "INS-PRO", "name": "Bảo hiểm Toàn diện Quốc tế (Liberty)", "price": 195000, "coverage": "2.000.000.000đ (Hủy chuyến, Hành lý, Y tế)" }
+  ],
+  "transfers": [
+    { "id": "TRF-NONE", "name": "Tự túc di chuyển sân bay", "price": 0 },
+    { "id": "TRF-SEDAN", "name": "Xe riêng 4 chỗ đón tiễn sân bay", "price": 320000 },
+    { "id": "TRF-LIMO", "name": "Limousine 9 chỗ VIP đưa đón tận nơi", "price": 550000 }
+  ]
+}

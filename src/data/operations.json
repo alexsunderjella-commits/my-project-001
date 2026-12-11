@@ -1,0 +1,30 @@
+{
+  "rooms": [
+    { "id": "RM-01", "hotelName": "Vinpearl Resort & Spa Phú Quốc", "name": "Deluxe Garden View", "size": "42m²", "bed": "1 Giường King", "capacity": 2, "price": 2750000, "available": 6, "breakfast": true, "refundable": true },
+    { "id": "RM-02", "hotelName": "Vinpearl Resort & Spa Phú Quốc", "name": "Ocean View Suite", "size": "68m²", "bed": "1 King + Sofa", "capacity": 3, "price": 3290000, "available": 3, "breakfast": true, "refundable": true },
+    { "id": "RM-03", "hotelName": "Vinpearl Resort & Spa Phú Quốc", "name": "Beachfront Pool Villa 3PN", "size": "240m²", "bed": "3 Giường King", "capacity": 6, "price": 8900000, "available": 2, "breakfast": true, "refundable": false }
+  ],
+  "transportSchedules": [
+    { "id": "TR-FL-01", "mode": "flight", "carrier": "Vietnam Airlines", "code": "VN163", "from": "Hà Nội (HAN)", "to": "Đà Nẵng (DAD)", "departTime": "07:30", "arriveTime": "08:50", "price": 1290000, "status": "Đúng giờ", "seatsLeft": 18 },
+    { "id": "TR-FL-02", "mode": "flight", "carrier": "Bamboo Airways", "code": "QH104", "from": "TP.HCM (SGN)", "to": "Phú Quốc (PQC)", "departTime": "10:15", "arriveTime": "11:20", "price": 1150000, "status": "Đúng giờ", "seatsLeft": 9 },
+    { "id": "TR-BUS-01", "mode": "bus", "carrier": "Sao Việt Limousine", "code": "SV-99", "from": "Hà Nội", "to": "Sapa", "departTime": "07:00", "arriveTime": "12:30", "price": 420000, "status": "Đang đón khách", "seatsLeft": 7 },
+    { "id": "TR-TRN-01", "mode": "train", "carrier": "Victoria Express", "code": "SP3", "from": "Ga Hà Nội", "to": "Ga Lào Cai", "departTime": "22:00", "arriveTime": "06:00", "price": 1950000, "status": "Đúng giờ", "seatsLeft": 12 },
+    { "id": "TR-CAR-01", "mode": "car", "carrier": "VietWander Mobility", "code": "VF8-DN", "from": "Sân bay Đà Nẵng", "to": "Hội An", "departTime": "Linh hoạt", "arriveTime": "45 phút", "price": 1250000, "status": "Sẵn sàng", "seatsLeft": 5 }
+  ],
+  "tourGuides": [
+    { "id": "GD-01", "name": "Nguyễn Minh Tuấn", "languages": ["Tiếng Việt", "English"], "specialty": "Di sản & Biển đảo", "rating": 4.95, "assignedTour": "Du Thuyền Hạ Long 5 Sao", "status": "Đang dẫn đoàn" },
+    { "id": "GD-02", "name": "Phạm Quốc Hưng", "languages": ["Tiếng Việt", "日本語"], "specialty": "Tour Nhật Bản", "rating": 4.92, "assignedTour": "Tour Nhật Bản 6N5Đ", "status": "Sẵn sàng" },
+    { "id": "GD-03", "name": "Lê Thúy Vy", "languages": ["Tiếng Việt", "English", "한국어"], "specialty": "Miền Trung & Hội An", "rating": 4.88, "assignedTour": "Bà Nà Hills & Hội An", "status": "Sẵn sàng" }
+  ],
+  "partners": [
+    { "id": "PRT-001", "name": "Heritage Cruises Hạ Long", "category": "Du thuyền", "verified": true, "score": 98, "revenueMonth": 1240000000, "payoutStatus": "Đã đối soát" },
+    { "id": "PRT-002", "name": "Vinpearl Hospitality", "category": "Khách sạn & Resort", "verified": true, "score": 96, "revenueMonth": 2180000000, "payoutStatus": "Chờ thanh toán" },
+    { "id": "PRT-007", "name": "Sun World Parks", "category": "Vé tham quan", "verified": true, "score": 97, "revenueMonth": 960000000, "payoutStatus": "Đã đối soát" }
+  ],
+  "pricingRules": [
+    { "id": "RULE-01", "name": "Phụ thu cuối tuần (T6 - CN)", "target": "Homestay & Resort", "adjustment": "+15%", "active": true },
+    { "id": "RULE-02", "name": "Early Bird đặt trước 30 ngày", "target": "Tour & Du thuyền", "adjustment": "-12%", "active": true },
+    { "id": "RULE-03", "name": "Cao điểm Tết Dương Lịch", "target": "Toàn hệ thống", "adjustment": "+20%", "active": false }
+  ],
+  "blackoutDates": ["2027-01-28", "2027-01-29", "2027-01-30", "2027-04-30", "2027-05-01"]
+}

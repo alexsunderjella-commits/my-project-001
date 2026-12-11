@@ -1,0 +1,426 @@
+:root {
+  --vw-primary: #0f766e;
+  --vw-primary-bright: #0284c7;
+  --vw-primary-dark: #115e59;
+  --vw-accent: #f59e0b;
+  --vw-coral: #e11d48;
+  --vw-bg: #faf9f6;
+  --vw-surface: #ffffff;
+  --vw-surface-alt: #f3f4f6;
+  --vw-text: #111827;
+  --vw-muted: #4b5563;
+  --vw-border: #e5e7eb;
+  --vw-shadow: 0 12px 32px -12px rgba(15, 23, 42, 0.14);
+  --vw-shadow-hover: 0 24px 48px -14px rgba(15, 118, 110, 0.28);
+}
+
+[data-theme='dark'] {
+  --vw-primary: #2dd4bf;
+  --vw-primary-bright: #38bdf8;
+  --vw-primary-dark: #0d9488;
+  --vw-accent: #fbbf24;
+  --vw-coral: #fb7185;
+  --vw-bg: #070d19;
+  --vw-surface: #0f172a;
+  --vw-surface-alt: #1e293b;
+  --vw-text: #f8fafc;
+  --vw-muted: #94a3b8;
+  --vw-border: #1e293b;
+  --vw-shadow: 0 14px 36px -12px rgba(0, 0, 0, 0.65);
+  --vw-shadow-hover: 0 24px 48px -12px rgba(45, 212, 191, 0.24);
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
+  background-color: var(--vw-bg);
+  color: var(--vw-text);
+  font-size: 1.02rem;
+  line-height: 1.65;
+  transition: background-color 0.35s ease, color 0.35s ease;
+  padding-bottom: 72px;
+}
+
+@media (min-width: 992px) {
+  body {
+    padding-bottom: 0;
+  }
+}
+
+/* Smooth page transition on route switch */
+@keyframes vwFadeSlideUp {
+  0% {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes vwKenBurns {
+  0% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+  100% {
+    transform: scale(1.09) translate3d(-1%, -1%, 0);
+  }
+}
+
+@keyframes vwPulseDot {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.45);
+    opacity: 0.55;
+  }
+}
+
+.vw-page-enter {
+  animation: vwFadeSlideUp 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.vw-live-dot {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background-color: #fde047;
+  animation: vwPulseDot 1.5s infinite ease-in-out;
+}
+
+/* Elevated surfaces & hover transitions */
+.vw-card {
+  background-color: var(--vw-surface);
+  border: 1px solid var(--vw-border);
+  border-radius: 1.25rem;
+  box-shadow: var(--vw-shadow);
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.3s ease;
+}
+
+.vw-card-hover:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--vw-shadow-hover);
+  border-color: var(--vw-primary);
+}
+
+.vw-img-zoom-wrap {
+  overflow: hidden;
+  position: relative;
+}
+
+.vw-img-zoom-wrap img {
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.vw-card-hover:hover .vw-img-zoom-wrap img,
+.vw-dest-card:hover img {
+  transform: scale(1.08);
+}
+
+/* Hero Carousel */
+.vw-hero-carousel {
+  position: relative;
+  border-radius: 1.75rem;
+  overflow: hidden;
+  min-height: 540px;
+  color: #ffffff;
+  box-shadow: 0 24px 60px -15px rgba(15, 23, 42, 0.45);
+}
+
+.vw-hero-slide {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  opacity: 0;
+  transition: opacity 0.9s ease-in-out;
+  z-index: 0;
+}
+
+.vw-hero-slide.active {
+  opacity: 1;
+  animation: vwKenBurns 11s ease-out forwards;
+}
+
+.vw-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    115deg,
+    rgba(6, 44, 48, 0.86) 0%,
+    rgba(15, 23, 42, 0.66) 55%,
+    rgba(124, 45, 18, 0.45) 100%
+  );
+  z-index: 1;
+}
+
+.vw-hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.vw-glass-panel {
+  background: rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 1.35rem;
+}
+
+/* Destination Overlay Card */
+.vw-dest-card {
+  position: relative;
+  border-radius: 1.25rem;
+  overflow: hidden;
+  height: 270px;
+  box-shadow: var(--vw-shadow);
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+}
+
+.vw-dest-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--vw-shadow-hover);
+}
+
+.vw-dest-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.vw-dest-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.05) 35%, rgba(15, 23, 42, 0.88) 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 1.25rem;
+  color: #fff;
+}
+
+.vw-badge-gradient {
+  background: linear-gradient(135deg, #0f766e, #0284c7);
+  color: #fff;
+}
+
+.vw-flash-gradient {
+  background: linear-gradient(90deg, #dc2626, #ea580c, #d97706);
+  color: #fff;
+}
+
+.vw-vn-ribbon {
+  background: linear-gradient(120deg, #0f766e, #0284c7 60%, #d97706);
+  color: #ffffff;
+  border-radius: 1.35rem;
+}
+
+.vw-img-cover {
+  object-fit: cover;
+  width: 100%;
+}
+
+.vw-navbar {
+  background-color: rgba(255, 255, 255, 0.92);
+  border-bottom: 1px solid var(--vw-border);
+  backdrop-filter: blur(14px);
+}
+
+[data-theme='dark'] .vw-navbar {
+  background-color: rgba(15, 23, 42, 0.92);
+}
+
+.vw-nav-link {
+  font-weight: 600;
+  font-size: 0.98rem;
+  padding: 0.5rem 0.85rem !important;
+  border-radius: 0.65rem;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.vw-nav-link:hover,
+.vw-nav-link.active {
+  background-color: rgba(15, 118, 110, 0.12);
+  color: var(--vw-primary) !important;
+}
+
+.vw-mobile-tabbar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 1030;
+  background-color: var(--vw-surface);
+  border-top: 1px solid var(--vw-border);
+}
+
+.vw-quick-fab {
+  position: fixed;
+  right: 1.5rem;
+  bottom: 5rem;
+  z-index: 1035;
+}
+
+@media (min-width: 992px) {
+  .vw-quick-fab {
+    bottom: 1.75rem;
+  }
+}
+
+.vw-sticky-sidebar {
+  position: sticky;
+  top: 6rem;
+}
+
+.vw-map-canvas {
+  background: radial-gradient(circle at 30% 30%, rgba(15, 118, 110, 0.16), transparent 60%),
+    linear-gradient(135deg, var(--vw-surface-alt), var(--vw-surface));
+  border: 1px dashed var(--vw-primary);
+  border-radius: 1.25rem;
+  min-height: 310px;
+  position: relative;
+  overflow: hidden;
+}
+
+.vw-bar-chart-col {
+  transition: height 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+  border-radius: 0.5rem 0.5rem 0 0;
+}
+
+.vw-countdown-box {
+  background: rgba(255, 255, 255, 0.22);
+  border-radius: 0.45rem;
+  padding: 0.15rem 0.45rem;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Rounded Pill Header Compartments */
+.vw-brand-pill {
+  background-color: var(--vw-surface-alt);
+  border: 1px solid var(--vw-border);
+  border-radius: 999px;
+  padding: 0.35rem 1rem 0.35rem 0.45rem;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.vw-brand-pill:hover {
+  transform: translateY(-1px);
+  box-shadow: var(--vw-shadow);
+}
+
+.vw-nav-pill-group {
+  background-color: var(--vw-surface-alt);
+  border: 1px solid var(--vw-border);
+  border-radius: 999px;
+  padding: 0.3rem 0.45rem;
+}
+
+.vw-nav-pill-group .vw-nav-link {
+  border-radius: 999px !important;
+  padding: 0.45rem 0.95rem !important;
+}
+
+.vw-nav-pill-group .vw-nav-link.active {
+  background: linear-gradient(135deg, #0f766e, #0284c7);
+  color: #ffffff !important;
+  box-shadow: 0 6px 16px -4px rgba(15, 118, 110, 0.45);
+}
+
+.vw-action-pill-group {
+  background-color: var(--vw-surface-alt);
+  border: 1px solid var(--vw-border);
+  border-radius: 999px;
+  padding: 0.3rem 0.55rem;
+}
+
+/* Distinct Rounded Content Sections */
+.vw-section-box {
+  border-radius: 2rem;
+  padding: 2rem;
+  border: 1px solid var(--vw-border);
+  background-color: var(--vw-surface);
+  box-shadow: var(--vw-shadow);
+}
+
+@media (min-width: 992px) {
+  .vw-section-box {
+    padding: 2.75rem;
+  }
+}
+
+.vw-section-jade {
+  background: linear-gradient(180deg, rgba(15, 118, 110, 0.06), rgba(2, 132, 199, 0.03));
+  border: 1px solid rgba(15, 118, 110, 0.18);
+  border-radius: 2rem;
+}
+
+.vw-section-sunset {
+  background: linear-gradient(180deg, rgba(245, 158, 11, 0.09), rgba(225, 29, 72, 0.04));
+  border: 1px solid rgba(245, 158, 11, 0.24);
+  border-radius: 2rem;
+}
+
+.vw-hero-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+
+.vw-hero-heading-pill {
+  background: rgba(15, 23, 42, 0.48);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 1.5rem;
+}
+
+.vw-video-card {
+  position: relative;
+  border-radius: 1.5rem;
+  overflow: hidden;
+  height: 350px;
+  background: #0f172a;
+  box-shadow: var(--vw-shadow);
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+}
+
+.vw-video-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--vw-shadow-hover);
+}
+
+.vw-video-card video,
+.vw-video-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.vw-mosaic-tile {
+  position: relative;
+  border-radius: 1.35rem;
+  overflow: hidden;
+  box-shadow: var(--vw-shadow);
+}
+
+.vw-mosaic-tile img {
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.vw-mosaic-tile:hover img {
+  transform: scale(1.08);
+}

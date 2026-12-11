@@ -1,0 +1,97 @@
+[
+  {
+    "id": "USR-001",
+    "username": "minhanh.nguyen",
+    "email": "minhanh@vietwander.vn",
+    "password": "123456",
+    "fullName": "Nguyễn Minh Anh",
+    "phone": "0905 123 456",
+    "role": "traveler",
+    "tier": "Gold Explorer",
+    "points": 14850,
+    "nextTierPoints": 20000,
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80",
+    "status": "active",
+    "twoFactorEnabled": true,
+    "socialProvider": "Google",
+    "city": "TP. Hồ Chí Minh",
+    "joinedDate": "2024-03-15",
+    "savedTravelers": [
+      { "id": "TRV-1", "name": "Nguyễn Minh Anh", "passport": "C8829104", "dob": "1996-05-12", "nationality": "Việt Nam" },
+      { "id": "TRV-2", "name": "Trần Hoàng Nam", "passport": "C7712033", "dob": "1994-11-28", "nationality": "Việt Nam" }
+    ],
+    "wishlist": ["PRD-TOUR-001", "PRD-HOTEL-002", "PRD-TOUR-010"],
+    "notifications": [
+      { "id": "NTF-1", "title": "Flash Sale Hạ Long giảm 16%", "time": "10 phút trước", "read": false, "type": "promo" },
+      { "id": "NTF-2", "title": "Mã vé QR Bà Nà Hills đã sẵn sàng", "time": "2 giờ trước", "read": true, "type": "booking" }
+    ]
+  },
+  {
+    "id": "USR-002",
+    "username": "partner.halong",
+    "email": "partner@vietwander.vn",
+    "password": "123456",
+    "fullName": "Công Ty Du Thuyền Heritage Hạ Long",
+    "phone": "0912 888 999",
+    "role": "partner",
+    "tier": "Verified Partner",
+    "points": 0,
+    "nextTierPoints": 0,
+    "avatar": "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=300&q=80",
+    "status": "active",
+    "twoFactorEnabled": true,
+    "socialProvider": "Email",
+    "city": "Quảng Ninh",
+    "joinedDate": "2023-08-01",
+    "savedTravelers": [],
+    "wishlist": [],
+    "notifications": [
+      { "id": "NTF-3", "title": "Bạn có 4 đơn đặt tour mới cần xác nhận", "time": "15 phút trước", "read": false, "type": "order" }
+    ]
+  },
+  {
+    "id": "USR-003",
+    "username": "admin.vietwander",
+    "email": "admin@vietwander.vn",
+    "password": "123456",
+    "fullName": "Phan Tiến Đạt (Quản Trị Viên)",
+    "phone": "0988 999 000",
+    "role": "admin",
+    "tier": "Super Admin",
+    "points": 99000,
+    "nextTierPoints": 100000,
+    "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=300&q=80",
+    "status": "active",
+    "twoFactorEnabled": true,
+    "socialProvider": "SSO Enterprise",
+    "city": "Hà Nội",
+    "joinedDate": "2022-01-10",
+    "savedTravelers": [],
+    "wishlist": ["PRD-CRUISE-008"],
+    "notifications": [
+      { "id": "NTF-4", "title": "Báo cáo doanh thu tháng 12 đạt 4.8 tỷ VNĐ", "time": "1 giờ trước", "read": false, "type": "system" },
+      { "id": "NTF-5", "title": "Có 2 yêu cầu hoàn tiền đang chờ duyệt", "time": "3 giờ trước", "read": false, "type": "refund" }
+    ]
+  },
+  {
+    "id": "USR-004",
+    "username": "huonggiang.le",
+    "email": "giang.le@gmail.com",
+    "password": "123456",
+    "fullName": "Lê Hương Giang",
+    "phone": "0934 567 890",
+    "role": "traveler",
+    "tier": "Silver Member",
+    "points": 5400,
+    "nextTierPoints": 10000,
+    "avatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=300&q=80",
+    "status": "active",
+    "twoFactorEnabled": false,
+    "socialProvider": "Facebook",
+    "city": "Đà Nẵng",
+    "joinedDate": "2025-02-20",
+    "savedTravelers": [],
+    "wishlist": ["PRD-HOMESTAY-003"],
+    "notifications": []
+  }
+]

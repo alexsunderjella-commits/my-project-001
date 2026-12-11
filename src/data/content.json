@@ -1,0 +1,128 @@
+{
+  "reviews": [
+    { "id": "REV-1", "productId": "PRD-TOUR-001", "author": "Trần Thảo My", "rating": 5, "date": "2026-12-01", "verified": true, "comment": "Du thuyền quá đẹp, đồ ăn hải sản tươi ngon, hướng dẫn viên Minh Tuấn cực kỳ nhiệt tình!", "helpful": 34 },
+    { "id": "REV-2", "productId": "PRD-HOTEL-002", "author": "Nguyễn Quốc Bảo", "rating": 5, "date": "2026-11-24", "verified": true, "comment": "Hồ bơi vô cực tuyệt đỉnh, check-in nhanh bằng QR không cần chờ đợi.", "helpful": 21 },
+    { "id": "REV-3", "productId": "PRD-ACT-007", "author": "Hoàng Yến Nhi", "rating": 4, "date": "2026-11-18", "verified": true, "comment": "Cầu Vàng buổi sáng sớm rất ít người, buffet trưa đa dạng món Á Âu.", "helpful": 15 }
+  ],
+  "blogs": [
+    {
+      "id": "BLG-1",
+      "title": "Kinh Nghiệm Săn Mây Đà Lạt & Check-in 7 Quán Cà Phê View Rừng Thông Đỉnh Nhất",
+      "category": "Cẩm Nang Du Lịch",
+      "author": "Lan Anh Travel",
+      "date": "2026-12-09",
+      "readTime": "6 phút đọc",
+      "image": "https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?auto=format&fit=crop&w=800&q=80",
+      "excerpt": "Khám phá khung giờ vàng từ 5h15 đến 6h30 sáng tại Cầu Đất và lộ trình di chuyển an toàn bằng xe máy hoặc thuê xe điện."
+    },
+    {
+      "id": "BLG-2",
+      "title": "Top 5 Du Thuyền 5 Sao Vịnh Hạ Long Đáng Trải Nghiệm Nhất Mùa Đông",
+      "category": "Review Nghỉ Dưỡng",
+      "author": "Minh Quân",
+      "date": "2026-12-05",
+      "readTime": "8 phút đọc",
+      "image": "https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&w=800&q=80",
+      "excerpt": "So sánh chi tiết hạng phòng, hải trình Hang Sửng Sốt — Vịnh Lan Hạ và mẹo săn Flash Sale giảm tới 25%."
+    },
+    {
+      "id": "BLG-3",
+      "title": "Hướng Dẫn Xin Visa Nhật Bản Tự Túc & Trải Nghiệm Tàu Shinkansen Cho Người Mới",
+      "category": "Du Lịch Quốc Tế",
+      "author": "Hương Giang",
+      "date": "2026-12-01",
+      "readTime": "10 phút đọc",
+      "image": "https://images.unsplash.com/photo-1545569341-9eb8b30979d9?auto=format&fit=crop&w=800&q=80",
+      "excerpt": "Checklist hồ sơ tài chính mới nhất 2026 và cách đặt vé JR Pass tiết kiệm chi phí di chuyển giữa Tokyo — Kyoto."
+    }
+  ],
+  "faqs": [
+    { "id": "FAQ-1", "question": "Làm sao để nhận vé điện tử E-Ticket QR sau khi thanh toán?", "answer": "Ngay sau khi thanh toán thành công qua VNPay, MoMo hoặc thẻ ngân hàng, hệ thống tự động gửi mã E-Ticket QR về email và lưu trong mục Ví Vé QR tại Trang Tài Khoản." },
+    { "id": "FAQ-2", "question": "Chính sách hoàn hủy tour và khách sạn như thế nào?", "answer": "Mỗi dịch vụ hiển thị rõ huy hiệu Chính sách hủy (ví dụ: Miễn phí hủy trước 48h/72h). Bạn có thể gửi yêu cầu hoàn tiền trực tiếp tại Lịch sử đặt chỗ." },
+    { "id": "FAQ-3", "question": "Tôi có thể chuyển đổi tiền tệ và xuất hóa đơn VAT không?", "answer": "Có! Hệ thống hỗ trợ chuyển đổi giá theo VND, USD, EUR, JPY, KRW theo tỷ giá thời gian thực và hỗ trợ xuất hóa đơn điện tử VAT cho doanh nghiệp." },
+    { "id": "FAQ-4", "question": "Làm sao để đăng ký trở thành đối tác cung cấp tour/khách sạn?", "answer": "Truy cập mục Cổng Đối Tác trên thanh menu, hoàn thành 4 bước hồ sơ doanh nghiệp và tải lên giấy phép kinh doanh để được duyệt trong 24 giờ." }
+  ],
+  "qaThreads": [
+    { "id": "QA-1", "question": "Tháng 12 đi Vịnh Hạ Long có lạnh và tắm biển được không?", "asker": "Hải Đăng", "answer": "Tháng 12 nước khá mát nên tắm biển hơi lạnh, nhưng trời nắng đẹp rất lý tưởng để chèo kayak, leo đỉnh Titop và ngắm hoàng hôn trên boong tàu.", "answeredBy": "HDV Nguyễn Minh Tuấn" },
+    { "id": "QA-2", "question": "Combo Phú Quốc có hỗ trợ xuất hóa đơn công ty không?", "asker": "Thùy Linh", "answer": "Hoàn toàn có ạ! Bạn chỉ cần nhập mã số thuế ở bước thanh toán, hóa đơn điện tử sẽ được gửi sau khi hoàn tất dịch vụ.", "answeredBy": "CSKH VietWander" }
+  ],
+  "analytics": {
+    "kpis": [
+      { "label": "Doanh thu tháng 12", "value": "4,82 tỷ ₫", "growth": "+18.4%", "icon": "bi-graph-up-arrow", "color": "primary" },
+      { "label": "Đơn đặt dịch vụ", "value": "1,428", "growth": "+12.1%", "icon": "bi-bag-check", "color": "success" },
+      { "label": "Khách hàng hoạt động", "value": "18,940", "growth": "+9.7%", "icon": "bi-people", "color": "info" },
+      { "label": "Tỷ lệ hài lòng", "value": "98.6%", "growth": "+0.8%", "icon": "bi-star-fill", "color": "warning" }
+    ],
+    "monthlyRevenue": [
+      { "month": "T7", "revenue": 2950, "bookings": 890 },
+      { "month": "T8", "revenue": 3420, "bookings": 1020 },
+      { "month": "T9", "revenue": 3180, "bookings": 940 },
+      { "month": "T10", "revenue": 3890, "bookings": 1150 },
+      { "month": "T11", "revenue": 4210, "bookings": 1290 },
+      { "month": "T12", "revenue": 4820, "bookings": 1428 }
+    ],
+    "auditLogs": [
+      { "id": "LOG-101", "actor": "admin.vietwander", "action": "Duyệt chiến dịch Flash Sale Cuối Năm", "module": "Marketing", "time": "2026-12-11 21:15", "ip": "14.232.118.45" },
+      { "id": "LOG-102", "actor": "partner.halong", "action": "Cập nhật tồn kho 14 cabin Du thuyền 5*", "module": "Inventory", "time": "2026-12-11 20:42", "ip": "113.190.240.12" },
+      { "id": "LOG-103", "actor": "system.fraud", "action": "Cảnh báo 1 giao dịch thẻ quốc tế bất thường", "module": "Security", "time": "2026-12-11 19:05", "ip": "Internal" }
+    ],
+    "rolesMatrix": [
+      { "role": "Super Admin", "users": true, "products": true, "payments": true, "refunds": true, "reports": true, "system": true },
+      { "role": "Partner / Supplier", "users": false, "products": true, "payments": false, "refunds": false, "reports": true, "system": false },
+      { "role": "Customer Support", "users": true, "products": false, "payments": true, "refunds": true, "reports": false, "system": false },
+      { "role": "Traveler", "users": false, "products": false, "payments": false, "refunds": false, "reports": false, "system": false }
+    ]
+  },
+  "travelVideos": [
+    {
+      "id": "VID-1",
+      "title": "Bay Flycam Vịnh Hạ Long & Bãi Biển Xanh Ngọc",
+      "location": "Quảng Ninh — Việt Nam",
+      "duration": "00:24",
+      "views": "128K lượt xem",
+      "videoUrl": "https://assets.mixkit.co/videos/4138/4138-720.mp4",
+      "poster": "https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&w=900&q=80",
+      "tag": "Du Thuyền 5*"
+    },
+    {
+      "id": "VID-2",
+      "title": "Sóng Biển Hoàng Hôn Đảo Ngọc Phú Quốc",
+      "location": "Phú Quốc — Kiên Giang",
+      "duration": "00:18",
+      "views": "96K lượt xem",
+      "videoUrl": "https://assets.mixkit.co/videos/2695/2695-720.mp4",
+      "poster": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=900&q=80",
+      "tag": "Biển Đảo"
+    },
+    {
+      "id": "VID-3",
+      "title": "Săn Mây Đỉnh Núi & Rừng Thông Đà Lạt Sapa",
+      "location": "Tây Bắc & Tây Nguyên",
+      "duration": "00:20",
+      "views": "142K lượt xem",
+      "videoUrl": "https://assets.mixkit.co/videos/1918/1918-720.mp4",
+      "poster": "https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=900&q=80",
+      "tag": "Săn Mây"
+    },
+    {
+      "id": "VID-4",
+      "title": "Nhịp Sống Đêm Phố Cổ Hội An & Thành Phố Sáng Đèn",
+      "location": "Đà Nẵng — Hội An",
+      "duration": "00:16",
+      "views": "84K lượt xem",
+      "videoUrl": "https://assets.mixkit.co/videos/4078/4078-720.mp4",
+      "poster": "https://images.unsplash.com/photo-1559592413-7cec4d0cae2b?auto=format&fit=crop&w=900&q=80",
+      "tag": "Văn Hóa"
+    }
+  ],
+  "photoMosaic": [
+    { "id": "PHO-1", "title": "Vịnh Hạ Long buổi sớm mai", "place": "Quảng Ninh", "image": "https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&w=900&q=80" },
+    { "id": "PHO-2", "title": "Cầu Vàng Bà Nà Hills trong mây", "place": "Đà Nẵng", "image": "https://images.unsplash.com/photo-1559592413-7cec4d0cae2b?auto=format&fit=crop&w=900&q=80" },
+    { "id": "PHO-3", "title": "Ruộng bậc thang Sapa mùa lúa chín", "place": "Lào Cai", "image": "https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=crop&w=900&q=80" },
+    { "id": "PHO-4", "title": "Resort hồ bơi vô cực Phú Quốc", "place": "Phú Quốc", "image": "https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=900&q=80" },
+    { "id": "PHO-5", "title": "Nhà gỗ săn mây đồi thông", "place": "Đà Lạt", "image": "https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?auto=format&fit=crop&w=900&q=80" },
+    { "id": "PHO-6", "title": "Phố cổ đèn lồng bên sông Hoài", "place": "Hội An", "image": "https://images.unsplash.com/photo-1555921015-5532091f6026?auto=format&fit=crop&w=900&q=80" },
+    { "id": "PHO-7", "title": "Du thuyền sang trọng giữa biển xanh", "place": "Singapore", "image": "https://images.unsplash.com/photo-1548574505-5e239809ee19?auto=format&fit=crop&w=900&q=80" },
+    { "id": "PHO-8", "title": "Cung đường lá đỏ Kyoto", "place": "Nhật Bản", "image": "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=900&q=80" }
+  ]
+}
